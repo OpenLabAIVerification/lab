@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const repoOf = (url: string) => repos.find((r) => r.url === url.replace(/\/$/, ''));
-const readme = (r: Repo) => ({ repo: `ai-verification-observatory/${r.name}`, commit: r.commit, path: 'README.md' });
+const readme = (r: Repo) => ({ repo: `OpenLabAIVerification/${r.name}`, commit: r.commit, path: 'README.md' });
 
 export default function ProjectsPage() {
   const covered = new Set(projects.map((p) => repoOf(p.repo)?.name).filter(Boolean));

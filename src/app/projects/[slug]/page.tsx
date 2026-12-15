@@ -35,7 +35,7 @@ export default async function ProjectPage({ params }: Params) {
               <section>
                 <h2>Latest from the repository</h2>
                 <p className="note-line"><a href={`${r.url}/blob/${r.commit}/README.md`} className="link ext"><span className="mono">{r.name}/README.md</span></a> at <span className="mono">{short(r.commit)}</span>, {r.date}</p>
-                {r.status ? <Md text={r.status} ctx={{ repo: `ai-verification-observatory/${r.name}`, commit: r.commit, path: 'README.md' }} />
+                {r.status ? <Md text={r.status} ctx={{ repo: `OpenLabAIVerification/${r.name}`, commit: r.commit, path: 'README.md' }} />
                   : <p className="note-line">The README at this commit has no Status section.</p>}
               </section>
             )}

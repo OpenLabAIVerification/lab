@@ -41,7 +41,7 @@ export const bench = benchData;
 export const redteam = redteamData;
 
 export const GH = 'https://github.com';
-export const ORG_URL = `${GH}/ai-verification-observatory`;
+export const ORG_URL = `${GH}/OpenLabAIVerification`;
 export const short = (sha: string) => sha.slice(0, 7);
 export const blob = (repo: string, commit: string, path: string) => `${GH}/${repo}/blob/${commit}/${path}`;
 export const kbFile = (path: string) => blob(kb.source.repo, kb.source.commit, path);

@@ -10,7 +10,7 @@ import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 
-const ORG = 'ai-verification-observatory';
+const ORG = 'OpenLabAIVerification';
 const KB = resolve(process.env.KB_PATH ?? '../knowledge-base');
 const OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../src/data');
 const BENCH_RELEASE = 'v1.0';

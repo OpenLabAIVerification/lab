@@ -1,6 +1,6 @@
 {
  "source": {
-  "repo": "ai-verification-observatory/inference-proofs",
+  "repo": "OpenLabAIVerification/inference-proofs",
   "commit": "dae281125fc21bb9cc0136a0182ce40f2dc95c03",
   "date": "2026-11-24",
   "path": "releases/v1.0/board.json"

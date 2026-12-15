@@ -66,7 +66,7 @@ export default function RedTeamPage() {
                   <li key={r.name}>
                     <a href={r.url} className="t ext mono">{r.name}</a>
                     <span className="meta"> at <span className="mono">{short(r.commit)}</span></span>
-                    <span className="sub prose-inline" dangerouslySetInnerHTML={{ __html: mdInline((r.status ?? 'No Status section.').split('\n')[0], { repo: `ai-verification-observatory/${r.name}`, commit: r.commit, path: 'README.md' }) }} />
+                    <span className="sub prose-inline" dangerouslySetInnerHTML={{ __html: mdInline((r.status ?? 'No Status section.').split('\n')[0], { repo: `OpenLabAIVerification/${r.name}`, commit: r.commit, path: 'README.md' }) }} />
                   </li>
                 ))}
               </ul>

@@ -4,7 +4,7 @@ Instructions for coding agents and humans working in this repository. `CLAUDE.md
 
 ## Project
 
-The research platform of the AI Verification Observatory. It reads the organisation's repositories, mainly the [knowledge base](https://github.com/ai-verification-observatory/knowledge-base), and renders them as one navigable map of claims, tracks, open problems, projects and findings. `README.md` holds the readers, the views, the data sources, the open questions and the decisions. Where an open question is still blank, ask a maintainer before building on an assumption.
+The research platform of the AI Verification Observatory. It reads the organisation's repositories, mainly the [knowledge base](https://github.com/OpenLabAIVerification/knowledge-base), and renders them as one navigable map of claims, tracks, open problems, projects and findings. `README.md` holds the readers, the views, the data sources, the open questions and the decisions. Where an open question is still blank, ask a maintainer before building on an assumption.
 
 ## Stack
 
@@ -26,7 +26,7 @@ Visual decisions live in `DESIGN.md` and product context in `PRODUCT.md`. Read b
 
 ## Knowledge base
 
-Shared findings live in https://github.com/ai-verification-observatory/knowledge-base.
+Shared findings live in https://github.com/OpenLabAIVerification/knowledge-base.
 
 - Before changing how a note type is shown, read the knowledge base's `AGENTS.md`, `templates/` and `scripts/check.py`.
 - A view that needs data the knowledge base does not hold starts as a pull request there, not as content here.

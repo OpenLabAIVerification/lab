@@ -7,7 +7,7 @@
 [![Status: first build](https://img.shields.io/badge/status-first%20build-lightgrey)](#status)
 [![Stack: Next.js](https://img.shields.io/badge/stack-Next.js-lightgrey)](#stack)
 [![Licence: Apache-2.0 + CC BY 4.0](https://img.shields.io/badge/licence-Apache--2.0%20%2B%20CC%20BY%204.0-D22128)](#repository)
-[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/ai-verification-observatory)
+[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/OpenLabAIVerification)
 
 </div>
 
@@ -52,18 +52,18 @@ First build. A Next.js app renders every view from a snapshot of the source repo
 | **Problems** | a board of open problems, filterable by kind (math, hardware, empirical, policy), priority and status | `problems/` |
 | **Findings** | a feed of results, positive and negative, each with its strength, status and evidence commit | `findings/` |
 | **Projects** | each repository with its status, latest progress update and findings | `projects/` and the repositories themselves |
-| **Benchmarks** | results with their claim cards and correctness gates, as the benchmark publishes them | [inference-proofs](https://github.com/ai-verification-observatory/inference-proofs) |
-| **Red team** | engagements, attacks that broke a target and attacks it held against | [redteam](https://github.com/ai-verification-observatory/redteam) |
+| **Benchmarks** | results with their claim cards and correctness gates, as the benchmark publishes them | [inference-proofs](https://github.com/OpenLabAIVerification/inference-proofs) |
+| **Red team** | engagements, attacks that broke a target and attacks it held against | [redteam](https://github.com/OpenLabAIVerification/redteam) |
 | **Sources** | papers, posts and code the tracks rely on | `sources/` |
 
 ## Data sources
 
 | Repository | What the lab reads | Contract |
 |---|---|---|
-| [knowledge-base](https://github.com/ai-verification-observatory/knowledge-base) | claims, tracks, problems, findings, projects, sources | Markdown with flat frontmatter, validated by its `scripts/check.py` |
-| [inference-proofs](https://github.com/ai-verification-observatory/inference-proofs) | benchmark results and claim cards | to be agreed, see question 3 |
-| [redteam](https://github.com/ai-verification-observatory/redteam) and [redteam-pouw](https://github.com/ai-verification-observatory/redteam-pouw) | engagement scopes and attack logs, once public | to be agreed |
-| [autoresearch](https://github.com/ai-verification-observatory/autoresearch) | loop runs and the findings they drafted | to be agreed |
+| [knowledge-base](https://github.com/OpenLabAIVerification/knowledge-base) | claims, tracks, problems, findings, projects, sources | Markdown with flat frontmatter, validated by its `scripts/check.py` |
+| [inference-proofs](https://github.com/OpenLabAIVerification/inference-proofs) | benchmark results and claim cards | to be agreed, see question 3 |
+| [redteam](https://github.com/OpenLabAIVerification/redteam) and [redteam-pouw](https://github.com/OpenLabAIVerification/redteam-pouw) | engagement scopes and attack logs, once public | to be agreed |
+| [autoresearch](https://github.com/OpenLabAIVerification/autoresearch) | loop runs and the findings they drafted | to be agreed |
 | `poc-*` repositories | README status and decisions | knowledge-base project notes point to them |
 | [AI Verification Tech Map](https://trustbutveri.fyi/) | external catalogue of mechanisms and implementations | linked, not copied |
 
@@ -116,8 +116,8 @@ Every page links each fact to its file at the commit the snapshot read. Set `GIT
 
 | Repository | Role |
 |---|---|
-| [knowledge-base](https://github.com/ai-verification-observatory/knowledge-base) | The data: claims, tracks, problems, findings, projects, sources |
-| [inference-proofs](https://github.com/ai-verification-observatory/inference-proofs), [redteam](https://github.com/ai-verification-observatory/redteam), [autoresearch](https://github.com/ai-verification-observatory/autoresearch), `poc-*` | Experiments whose results the lab shows |
+| [knowledge-base](https://github.com/OpenLabAIVerification/knowledge-base) | The data: claims, tracks, problems, findings, projects, sources |
+| [inference-proofs](https://github.com/OpenLabAIVerification/inference-proofs), [redteam](https://github.com/OpenLabAIVerification/redteam), [autoresearch](https://github.com/OpenLabAIVerification/autoresearch), `poc-*` | Experiments whose results the lab shows |
 | This repository | The platform that renders all of it |
 
 ## Decisions
@@ -139,6 +139,6 @@ Every choice of stack, pipeline, contract and hosting lands here, with its reaso
 
 ## Repository
 
-Part of the [AI Verification Observatory](https://github.com/ai-verification-observatory). Code is licensed under [Apache-2.0](LICENSE); text under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Coding agents read [AGENTS.md](AGENTS.md) first.
+Part of the [AI Verification Observatory](https://github.com/OpenLabAIVerification). Code is licensed under [Apache-2.0](LICENSE); text under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Coding agents read [AGENTS.md](AGENTS.md) first.
 
-Missing a view, or found a page that misstates a result? [Open an issue](https://github.com/ai-verification-observatory/lab/issues). If the error is in the data, fix it in the repository that holds it.
+Missing a view, or found a page that misstates a result? [Open an issue](https://github.com/OpenLabAIVerification/lab/issues). If the error is in the data, fix it in the repository that holds it.

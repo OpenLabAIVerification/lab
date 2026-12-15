@@ -1,6 +1,6 @@
 {
  "source": {
-  "repo": "ai-verification-observatory/knowledge-base",
+  "repo": "OpenLabAIVerification/knowledge-base",
   "commit": "0e3910d7fbfeafaaf92bc8cf9929302e744876f1",
   "date": "2026-12-02"
  },
@@ -885,7 +885,7 @@
      },
      {
       "heading": "Sources",
-      "md": "- [Inference Proofs RFCs](https://github.com/ai-verification-observatory/inference-proofs/blob/main/rfcs/README.md)\n- [Attestable, Proving LLMs at Scale (2026)](../sources/attestable-proving-llms-scale.md)\n- [Sun, Li, Zhang, zkLLM: Zero Knowledge Proofs for Large Language Models (CCS 2024)](../sources/zkllm.md)"
+      "md": "- [Inference Proofs RFCs](https://github.com/OpenLabAIVerification/inference-proofs/blob/main/rfcs/README.md)\n- [Attestable, Proving LLMs at Scale (2026)](../sources/attestable-proving-llms-scale.md)\n- [Sun, Li, Zhang, zkLLM: Zero Knowledge Proofs for Large Language Models (CCS 2024)](../sources/zkllm.md)"
      }
     ]
    },
@@ -1560,7 +1560,7 @@
     "updated": "2026-11-20",
     "title": "Autoresearch",
     "track": "autoresearch",
-    "repo": "https://github.com/ai-verification-observatory/autoresearch",
+    "repo": "https://github.com/OpenLabAIVerification/autoresearch",
     "maintainers": [
      "AbdelStark"
     ],
@@ -1587,7 +1587,7 @@
     "updated": "2026-11-20",
     "title": "Inference Proofs",
     "track": "proof-of-inference",
-    "repo": "https://github.com/ai-verification-observatory/inference-proofs",
+    "repo": "https://github.com/OpenLabAIVerification/inference-proofs",
     "maintainers": [
      "AbdelStark"
     ],
@@ -1614,7 +1614,7 @@
     "updated": "2026-11-20",
     "title": "Memory exhaustion proof of concept",
     "track": "memory-exhaustion",
-    "repo": "https://github.com/ai-verification-observatory/poc-memory-exhaustion",
+    "repo": "https://github.com/OpenLabAIVerification/poc-memory-exhaustion",
     "maintainers": [
      "percept-denigrate"
     ],
@@ -1641,7 +1641,7 @@
     "updated": "2026-11-20",
     "title": "Red team",
     "track": "redteam",
-    "repo": "https://github.com/ai-verification-observatory/redteam",
+    "repo": "https://github.com/OpenLabAIVerification/redteam",
     "maintainers": [
      "AbdelStark"
     ],

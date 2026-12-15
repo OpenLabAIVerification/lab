@@ -34,7 +34,7 @@ The lab adds no facts. Every claim an agreement might ask to verify is shown wit
 
 ## Operating Context
 
-- Data lives in Markdown with flat frontmatter in `ai-verification-observatory/knowledge-base`, validated by its `scripts/check.py`. Note types: claim, track, problem, finding, project, source.
+- Data lives in Markdown with flat frontmatter in `OpenLabAIVerification/knowledge-base`, validated by its `scripts/check.py`. Note types: claim, track, problem, finding, project, source.
 - Benchmark results come from `inference-proofs` release indexes and claim cards.
 - Red-team targets come from `redteam-pouw` `targets/*/README.md`.
 - Other repositories (`redteam`, `autoresearch`, `poc-*`) are scaffolds; their README status is the only data they hold today.
