@@ -9,7 +9,7 @@ import './findings.css';
 
 export const metadata: Metadata = {
   title: 'Findings',
-  description: 'Results from Observatory projects, positive and negative, each with its strength and status.',
+  description: 'Results from OLAV projects, positive and negative, each with its strength and status.',
 };
 
 export default function FindingsPage() {

@@ -5,7 +5,7 @@ import { kb, tracks, byTrack, problemsOf, projectsOf, claimsOf, isOpen, counts, 
 
 export const metadata: Metadata = {
   title: 'Tracks',
-  description: 'Every research track of the AI Verification Observatory, by area and maturity.',
+  description: 'Every research track of OLAV, by area and maturity.',
 };
 
 export default function TracksPage() {

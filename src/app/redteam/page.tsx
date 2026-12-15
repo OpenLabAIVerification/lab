@@ -8,7 +8,7 @@ import './redteam.css';
 
 export const metadata: Metadata = {
   title: 'Red team',
-  description: "Targets the Observatory's red teams analyse: the claim, the mechanism and what is known to break or hold.",
+  description: "Targets OLAV's red teams analyse: the claim, the mechanism and what is known to break or hold.",
 };
 
 const ctx = (path: string) => ({ repo: redteam.source.repo, commit: redteam.source.commit, path });

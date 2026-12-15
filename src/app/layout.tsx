@@ -9,8 +9,8 @@ import Icon from '../components/Icon';
 import { kb, bench, redteam, short, ORG_URL, findIndex, counts, problems, tracksIn } from '../lib/kb';
 
 export const metadata: Metadata = {
-  title: { default: 'Lab · AI Verification Observatory', template: '%s · Lab' },
-  description: 'Where AI verification research stands, and what is still open. Claims, tracks, open problems, projects and findings from the AI Verification Observatory.',
+  title: { default: 'Lab · OLAV', template: '%s · Lab' },
+  description: 'Where AI verification research stands, and what is still open. Claims, tracks, open problems, projects and findings from OLAV, the Open Lab for AI Verification.',
   icons: { icon: { url: '/mark.svg', type: 'image/svg+xml' } },
 };
 export const viewport: Viewport = { themeColor: '#f5f5f7' };
@@ -60,9 +60,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a className="skip" href="#main">Skip to content</a>
         <div className="app">
           <aside id="sidebar" className="sidebar" popover="auto" aria-label="Lab">
-            <Link className="side-brand" href="/" aria-label="Lab, AI Verification Observatory, overview">
+            <Link className="side-brand" href="/" aria-label="Lab, OLAV, overview">
               <AppIcon />
-              <span><b>Lab</b><span>AI Verification Observatory</span></span>
+              <span><b>Lab</b><span>Open Lab for AI Verification</span></span>
             </Link>
             <Find index={findIndex()} />
             <Nav groups={groups} areas={kb.areas.map((a) => ({ id: a.id, label: a.label, count: tracksIn(a.id).length }))} />

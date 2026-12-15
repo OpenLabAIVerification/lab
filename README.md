@@ -7,11 +7,11 @@
 [![Status: first build](https://img.shields.io/badge/status-first%20build-lightgrey)](#status)
 [![Stack: Next.js](https://img.shields.io/badge/stack-Next.js-lightgrey)](#stack)
 [![Licence: Apache-2.0 + CC BY 4.0](https://img.shields.io/badge/licence-Apache--2.0%20%2B%20CC%20BY%204.0-D22128)](#repository)
-[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/OpenLabAIVerification)
+[![OLAV](https://img.shields.io/badge/org-OLAV-0a3d62)](https://github.com/OpenLabAIVerification)
 
 </div>
 
-The research platform of the AI Verification Observatory. It reads the organisation's repositories and turns them into one map you can navigate: which claims an agreement might ask to verify, which research tracks give evidence for them, which problems are still open, who works on what, and what each experiment found.
+The research platform of OLAV, the Open Lab for AI Verification. It reads the organisation's repositories and turns them into one map you can navigate: which claims an agreement might ask to verify, which research tracks give evidence for them, which problems are still open, who works on what, and what each experiment found.
 
 The lab adds no facts of its own. Every page renders what a repository already records, links to the file and commit it came from, and shows each result's status and strength. If a number is wrong, the fix is a pull request to the repository that holds it, and the lab picks it up.
 
@@ -139,6 +139,6 @@ Every choice of stack, pipeline, contract and hosting lands here, with its reaso
 
 ## Repository
 
-Part of the [AI Verification Observatory](https://github.com/OpenLabAIVerification). Code is licensed under [Apache-2.0](LICENSE); text under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Coding agents read [AGENTS.md](AGENTS.md) first.
+Part of [OLAV](https://github.com/OpenLabAIVerification), the Open Lab for AI Verification. Code is licensed under [Apache-2.0](LICENSE); text under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Coding agents read [AGENTS.md](AGENTS.md) first.
 
 Missing a view, or found a page that misstates a result? [Open an issue](https://github.com/OpenLabAIVerification/lab/issues). If the error is in the data, fix it in the repository that holds it.

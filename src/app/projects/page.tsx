@@ -8,7 +8,7 @@ import './projects.css';
 
 export const metadata: Metadata = {
   title: 'Projects',
-  description: 'Repositories and experiments of the AI Verification Observatory, with their status.',
+  description: 'Repositories and experiments of OLAV, with their status.',
 };
 
 const repoOf = (url: string) => repos.find((r) => r.url === url.replace(/\/$/, ''));

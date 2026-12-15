@@ -24,7 +24,7 @@
   {
    "name": "knowledge-base",
    "url": "https://github.com/OpenLabAIVerification/knowledge-base",
-   "description": "Shared findings from every AI Verification Observatory repository, positive or negative, in Markdown that people and coding agents both read and write.",
+   "description": "Shared findings from every OLAV repository, positive or negative, in Markdown that people and coding agents both read and write.",
    "commit": "0e3910d7fbfeafaaf92bc8cf9929302e744876f1",
    "date": "2026-12-02",
    "title": "Knowledge base",
@@ -34,7 +34,7 @@
   {
    "name": "lab",
    "url": "https://github.com/OpenLabAIVerification/lab",
-   "description": "Research platform for AI verification: claims, tracks, open problems, projects and results from every Observatory repository, in one navigable map.",
+   "description": "Research platform for AI verification: claims, tracks, open problems, projects and results from every OLAV repository, in one navigable map.",
    "commit": "3f2243570595bccdcce2361dc32f0b914cd4061a",
    "date": "2026-12-02",
    "title": "Lab",

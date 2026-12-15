@@ -26,7 +26,7 @@ Primary reader for the first release, confirmed 2026-12-02: the researcher and t
 
 ## Product Purpose
 
-The research platform of the AI Verification Observatory. It reads the organisation's repositories, chiefly the knowledge base, and renders them as one navigable map of claims, tracks, open problems, projects, findings and sources. Success: a reader finds where AI verification research stands on the claim or problem they care about, and what is still open, in under a minute, with every fact traceable to a file and commit.
+The research platform of OLAV, the Open Lab for AI Verification. It reads the organisation's repositories, chiefly the knowledge base, and renders them as one navigable map of claims, tracks, open problems, projects, findings and sources. Success: a reader finds where AI verification research stands on the claim or problem they care about, and what is still open, in under a minute, with every fact traceable to a file and commit.
 
 ## Positioning
 
@@ -54,7 +54,7 @@ The lab adds no facts. Every claim an agreement might ask to verify is shown wit
 
 ## Brand Commitments
 
-- Name: "Lab", part of the AI Verification Observatory.
+- Name: "Lab", part of OLAV, the Open Lab for AI Verification.
 - Voice: plain, dense, active voice, short sentences. Numbers carry units and conditions.
 - Precise language: never "secure", "proven" or "verified" without saying what and under which assumption.
 - Licences: code Apache-2.0, text CC BY 4.0.

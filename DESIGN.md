@@ -1,6 +1,6 @@
 ---
 name: Lab
-description: The research platform of the AI Verification Observatory, finished as a light desktop research dashboard in the manner of Apple's own apps.
+description: The research platform of OLAV, the Open Lab for AI Verification, finished as a light desktop research dashboard in the manner of Apple's own apps.
 colors:
   window: "#f5f5f7"
   sheet: "#ffffff"

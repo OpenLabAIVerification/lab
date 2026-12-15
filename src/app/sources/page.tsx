@@ -7,7 +7,7 @@ import './sources.css';
 
 export const metadata: Metadata = {
   title: 'Sources',
-  description: "Papers, posts and code the Observatory's research tracks rely on.",
+  description: "Papers, posts and code OLAV's research tracks rely on.",
 };
 
 // Group headings: the schema's kind, in the plural a reader expects.

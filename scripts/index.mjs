@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Index the Observatory's repositories into one static snapshot under src/data/.
+// Index OLAV's repositories into one static snapshot under src/data/.
 // The knowledge base is read from a local clone and validated by its own scripts/check.py.
 // Other repositories are read from GitHub at the commit each one's default branch points to.
 // shortcut: snapshot is committed and refreshed by hand (`npm run index`); replace with the
@@ -172,7 +172,7 @@ function indexKb() {
 
 // ---------- GitHub ----------
 
-const headers = { 'User-Agent': 'observatory-lab-indexer', Accept: 'application/vnd.github+json' };
+const headers = { 'User-Agent': 'olav-lab-indexer', Accept: 'application/vnd.github+json' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
 async function api(path) {

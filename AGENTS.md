@@ -4,7 +4,7 @@ Instructions for coding agents and humans working in this repository. `CLAUDE.md
 
 ## Project
 
-The research platform of the AI Verification Observatory. It reads the organisation's repositories, mainly the [knowledge base](https://github.com/OpenLabAIVerification/knowledge-base), and renders them as one navigable map of claims, tracks, open problems, projects and findings. `README.md` holds the readers, the views, the data sources, the open questions and the decisions. Where an open question is still blank, ask a maintainer before building on an assumption.
+The research platform of OLAV, the Open Lab for AI Verification. It reads the organisation's repositories, mainly the [knowledge base](https://github.com/OpenLabAIVerification/knowledge-base), and renders them as one navigable map of claims, tracks, open problems, projects and findings. `README.md` holds the readers, the views, the data sources, the open questions and the decisions. Where an open question is still blank, ask a maintainer before building on an assumption.
 
 ## Stack
 
